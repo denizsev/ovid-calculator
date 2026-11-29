@@ -4,7 +4,7 @@ A scientific calculator that keeps track of units, exact fractions and measureme
 
 **[Open the live app →](https://denizsev.github.io/ovid-calculator/)**
 
-![Ovid Calculator](docs/screenshot.jpg)
+![Ovid Calculator: typing 5 km + 300 m gives 5.3 km](docs/demo.gif)
 
 ## Features
 
