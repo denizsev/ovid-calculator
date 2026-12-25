@@ -1,5 +1,7 @@
 # Ovid Calculator
 
+[![CI](https://github.com/denizsev/ovid-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/denizsev/ovid-calculator/actions/workflows/ci.yml)
+
 A scientific calculator that keeps track of units, exact fractions and measurement error. If you ignore those features it behaves like any other calculator.
 
 **[Open the live app →](https://denizsev.github.io/ovid-calculator/)**
